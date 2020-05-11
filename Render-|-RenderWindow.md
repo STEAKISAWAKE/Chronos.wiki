@@ -1,5 +1,3 @@
-## Render Window
-
 ### Intention
 To create a window that the user can draw to.
 

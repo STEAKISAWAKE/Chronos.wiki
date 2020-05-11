@@ -1,4 +1,4 @@
-Modules:
+[How to Use]()
 <br>
 [Base Module](https://github.com/STEAKISAWAKE/Upsilon/wiki/Main-Module)
 <br>

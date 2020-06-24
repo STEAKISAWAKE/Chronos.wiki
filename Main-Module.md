@@ -1,1 +1,0 @@
-A module which cannot be disabled.
